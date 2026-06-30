@@ -1,0 +1,7 @@
+# Face ML via ONNX Runtime (no Visual C++ compiler required on Windows)
+onnxruntime==1.19.2
+
+# OpenCV is installed from requirements.txt — do not mix headless + full builds.
+
+# Optional: InsightFace Python package (needs MSVC Build Tools on Windows)
+# pip install insightface==0.7.3

@@ -1,0 +1,4 @@
+# Full install: pip install -r requirements-all.txt
+-r requirements.txt
+-r requirements-ml.txt
+-r requirements-qdrant.txt

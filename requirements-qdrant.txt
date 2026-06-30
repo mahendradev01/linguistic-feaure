@@ -1,0 +1,2 @@
+# Production vector DB (optional — use CPIDE_VECTOR_BACKEND=memory without this)
+qdrant-client>=1.8.0,<2.0
