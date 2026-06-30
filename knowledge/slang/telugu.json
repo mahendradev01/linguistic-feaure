@@ -1,0 +1,17 @@
+[
+  {"term": "babu", "region": "Hyderabad Telugu", "importance": 0.7, "meaning": "dear/dude"},
+  {"term": "mawa", "region": "Hyderabad Telugu", "importance": 0.75, "meaning": "bro/dude"},
+  {"term": "masth", "region": "Hyderabad Telugu", "importance": 0.8, "meaning": "awesome"},
+  {"term": "scene", "region": "Hyderabad Telugu (code-mixed)", "importance": 0.65, "meaning": "situation"},
+  {"term": "em ledu", "region": "Telugu (general)", "importance": 0.55, "meaning": "nothing/it's fine"},
+  {"term": "ela", "region": "Telugu (general)", "importance": 0.5, "meaning": "how"},
+  {"term": "enti", "region": "Telugu (general)", "importance": 0.55, "meaning": "what"},
+  {"term": "avunu", "region": "Telugu (general)", "importance": 0.5, "meaning": "yes/is it so"},
+  {"term": "ledu", "region": "Telugu (general)", "importance": 0.5, "meaning": "no/don't have"},
+  {"term": "bagundi", "region": "Telugu (general)", "importance": 0.55, "meaning": "it's good"},
+  {"term": "chala", "region": "Telugu (general)", "importance": 0.45, "meaning": "very/much"},
+  {"term": "re", "region": "Hyderabad Telugu", "importance": 0.6, "meaning": "informal address particle"},
+  {"term": "ra", "region": "Telugu (general)", "importance": 0.55, "meaning": "informal address particle"},
+  {"term": "nuvvu", "region": "Telugu (general)", "importance": 0.45, "meaning": "you"},
+  {"term": "nenu", "region": "Telugu (general)", "importance": 0.45, "meaning": "I/me"}
+]

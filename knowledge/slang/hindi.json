@@ -1,0 +1,17 @@
+[
+  {"term": "yaar", "region": "Hindi (Urban)", "importance": 0.75, "meaning": "friend/dude"},
+  {"term": "bhai", "region": "Hindi (general)", "importance": 0.7, "meaning": "brother/bro"},
+  {"term": "mast", "region": "Hindi (Urban)", "importance": 0.8, "meaning": "awesome"},
+  {"term": "jugaad", "region": "Hindi (Urban)", "importance": 0.85, "meaning": "hack/workaround"},
+  {"term": "kya baat", "region": "Hindi (Urban)", "importance": 0.7, "meaning": "wow/impressive"},
+  {"term": "arre", "region": "Hindi (general)", "importance": 0.55, "meaning": "hey/interjection"},
+  {"term": "accha", "region": "Hindi (general)", "importance": 0.5, "meaning": "okay/good"},
+  {"term": "nahi", "region": "Hindi (general)", "importance": 0.5, "meaning": "no"},
+  {"term": "haan", "region": "Hindi (general)", "importance": 0.5, "meaning": "yes"},
+  {"term": "kya", "region": "Hindi (general)", "importance": 0.45, "meaning": "what"},
+  {"term": "kaise", "region": "Hindi (general)", "importance": 0.45, "meaning": "how"},
+  {"term": "bakwas", "region": "Hindi (Urban)", "importance": 0.7, "meaning": "nonsense"},
+  {"term": "bekaar", "region": "Hindi (Urban)", "importance": 0.65, "meaning": "useless/worthless"},
+  {"term": "scene", "region": "Hindi (Urban code-mixed)", "importance": 0.6, "meaning": "situation"},
+  {"term": "timepass", "region": "Hindi (Urban)", "importance": 0.65, "meaning": "passing time casually"}
+]

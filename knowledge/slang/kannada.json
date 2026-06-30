@@ -1,0 +1,22 @@
+[
+  {"term": "magaa", "region": "Bengaluru Kannada", "importance": 0.85, "meaning": "dude/bro"},
+  {"term": "guru", "region": "Bengaluru Kannada", "importance": 0.7, "meaning": "buddy (colloquial)"},
+  {"term": "kya re", "region": "Bengaluru Kannada (code-mixed)", "importance": 0.6, "meaning": "what (mixed)"},
+  {"term": "sakkath", "region": "Bengaluru Kannada", "importance": 0.9, "meaning": "super/awesome"},
+  {"term": "beku", "region": "Kannada (general)", "importance": 0.55, "meaning": "want/need"},
+  {"term": "beda", "region": "Kannada (general)", "importance": 0.55, "meaning": "don't want"},
+  {"term": "haudu", "region": "Kannada (general)", "importance": 0.5, "meaning": "yes"},
+  {"term": "illa", "region": "Kannada (general)", "importance": 0.5, "meaning": "no/not"},
+  {"term": "chennagide", "region": "Kannada (general)", "importance": 0.55, "meaning": "it's good"},
+  {"term": "jasti", "region": "Kannada (general)", "importance": 0.6, "meaning": "too much/excess"},
+  {"term": "kelsa", "region": "North Karnataka", "importance": 0.55, "meaning": "work"},
+  {"term": "nange", "region": "Kannada (general)", "importance": 0.45, "meaning": "to me/for me"},
+  {"term": "ninage", "region": "Kannada (general)", "importance": 0.45, "meaning": "to you/for you"},
+  {"term": "yenu", "region": "Kannada (general)", "importance": 0.5, "meaning": "what"},
+  {"term": "hege", "region": "Kannada (general)", "importance": 0.5, "meaning": "how"},
+  {"term": "banni", "region": "Mysuru Kannada", "importance": 0.45, "meaning": "come (polite plural)"},
+  {"term": "koothu", "region": "Urban Kannada", "importance": 0.65, "meaning": "fun/drama"},
+  {"term": "mast", "region": "Bengaluru Kannada (code-mixed)", "importance": 0.7, "meaning": "great (Hindi loan)"},
+  {"term": "scene", "region": "Bengaluru Kannada (code-mixed)", "importance": 0.65, "meaning": "situation/scene"},
+  {"term": "adjust maadi", "region": "Bengaluru Kannada", "importance": 0.75, "meaning": "please adjust/manage"}
+]

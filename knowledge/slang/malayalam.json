@@ -1,0 +1,15 @@
+[
+  {"term": "mone", "region": "Malayalam (general)", "importance": 0.7, "meaning": "son/dude (informal)"},
+  {"term": "mole", "region": "Malayalam (general)", "importance": 0.65, "meaning": "girl/daughter (informal)"},
+  {"term": "poda", "region": "Malayalam (general)", "importance": 0.7, "meaning": "go away (informal)"},
+  {"term": "poyi", "region": "Malayalam (general)", "importance": 0.55, "meaning": "go (colloquial)"},
+  {"term": "enth", "region": "Malayalam (general)", "importance": 0.5, "meaning": "what"},
+  {"term": "eppadi", "region": "Malayalam (general)", "importance": 0.5, "meaning": "how"},
+  {"term": "alle", "region": "Malayalam (general)", "importance": 0.45, "meaning": "isn't it"},
+  {"term": "allello", "region": "Malayalam (general)", "importance": 0.45, "meaning": "or else"},
+  {"term": "kollam", "region": "Malayalam (general)", "importance": 0.55, "meaning": "fine/okay"},
+  {"term": "poli", "region": "Malayalam (Urban)", "importance": 0.75, "meaning": "awesome/excellent"},
+  {"term": "adipoli", "region": "Malayalam (Urban)", "importance": 0.85, "meaning": "super/excellent"},
+  {"term": "scene", "region": "Malayalam (code-mixed)", "importance": 0.6, "meaning": "situation"},
+  {"term": "scene ayi", "region": "Malayalam (Urban)", "importance": 0.65, "meaning": "became a situation/problem"}
+]

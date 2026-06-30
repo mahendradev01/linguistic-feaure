@@ -1,0 +1,68 @@
+{
+  "Chennai Slang (Madras Bashai)": {
+    "language": "tamil",
+    "markers": ["semma", "gethu", "galatta", "kashtam", "dei", "machan", "mass", "loosu", "po da", "enna da", "otha"],
+    "script_weight": 0.35,
+    "description": "North Chennai street register; Tamil blended with Hindi, Urdu, Telugu, and English. Raw, fast-paced, highly casual."
+  },
+  "Modern Urban Tanglish": {
+    "language": "tamil",
+    "markers": ["vibe", "scene", "semma scene", "saaavu", "oc", "vera level", "vibe aagala", "scene podraan"],
+    "script_weight": 0.3,
+    "description": "Youth/tech/college Tanglish in Chennai, Coimbatore, Bengaluru. Corporate-casual, internet-driven code-switching."
+  },
+  "Deep South Tamil (Nellai & Madurai)": {
+    "language": "tamil",
+    "markers": ["elae", "viyaabaaram", "anamana", "kasmalam", "thanni", "engae", "saptiya"],
+    "script_weight": 0.35,
+    "description": "Tirunelveli and Madurai register; village life, kinship terms, rural cinema influence."
+  },
+  "Kongu Tamil (Coimbatore & Erode)": {
+    "language": "tamil",
+    "markers": ["aungna", "ingna", "boya", "seri", "aama", "pechu", "apdiya"],
+    "script_weight": 0.35,
+    "description": "Western Tamil belt; polite suffixes on casual words, soft nasal register."
+  },
+  "Cinema & Pop Culture Tamil": {
+    "language": "tamil",
+    "markers": ["senjiruven", "thalapathy", "thala", "maame", "mass dialog"],
+    "script_weight": 0.25,
+    "description": "Kollywood-popularized punchy slang adopted statewide; meme-worthy dramatic register."
+  },
+  "Bengaluru Kannada": {
+    "language": "kannada",
+    "markers": ["magaa", "sakkath", "adjust maadi", "scene", "mast", "guru"],
+    "script_weight": 0.35,
+    "description": "Urban Kannada-English code-mixed style common in Bengaluru social media"
+  },
+  "Mysuru Kannada": {
+    "language": "kannada",
+    "markers": ["banni", "chennagide", "haudu", "illa"],
+    "script_weight": 0.35,
+    "description": "More formal/regional Kannada markers"
+  },
+  "North Karnataka": {
+    "language": "kannada",
+    "markers": ["kelsa", "jasti", "yenu", "hege"],
+    "script_weight": 0.35,
+    "description": "North Karnataka Kannada linguistic markers"
+  },
+  "Hyderabad Telugu": {
+    "language": "telugu",
+    "markers": ["mawa", "babu", "masth", "em ledu", "enti", "ela"],
+    "script_weight": 0.35,
+    "description": "Hyderabad urban Telugu with code-mixing tendencies"
+  },
+  "Urban Hindi": {
+    "language": "hindi",
+    "markers": ["yaar", "bhai", "jugaad", "mast", "bakwas", "timepass", "scene"],
+    "script_weight": 0.35,
+    "description": "Urban Hindi-English social media register"
+  },
+  "Malayalam Urban": {
+    "language": "malayalam",
+    "markers": ["adipoli", "poli", "poda", "mone", "scene ayi"],
+    "script_weight": 0.35,
+    "description": "Urban Malayalam online colloquial register"
+  }
+}
